@@ -59,6 +59,6 @@ dotnet run
 
 ## References
 
-**Documentation**: https://blazor.syncfusion.com/documentation/datagrid/connecting-to-adaptors/custom-adaptor
+**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/data-grid/connecting-to-adaptors/custom-adaptor
 
 **Online example**: https://blazor.syncfusion.com/demos/datagrid/custom-binding?theme=fluent2
