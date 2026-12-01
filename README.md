@@ -41,14 +41,19 @@ The sample includes a working example with order data that showcases all these c
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `Custom_binding.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Custom-Binding-in-Blazor-DataGrid-Component
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
